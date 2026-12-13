@@ -1,0 +1,155 @@
+mod.id = "rose_bush"
+mod.name = "Rose Bush"
+mod.group = "com.aeroshide"
+mod.archives_name = "rose-bush"
+mod.version = "2.0.0"
+
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19.7"
+
+["26.4"]
+mod.mc_compat = "26.4"
+mod.mc_releases = ["26.4"]
+deps.fabric_api = "0.169.2+26.4"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "22.0.0-rc.1"
+
+["26.3"]
+mod.mc_compat = "26.3"
+mod.mc_releases = ["26.3"]
+deps.fabric_api = "0.160.5+26.3"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "21.0.2"
+
+["26.2"]
+mod.mc_compat = "26.2"
+mod.mc_releases = ["26.2"]
+deps.fabric_api = "0.160.0+26.2"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "20.0.4"
+
+["26.1.2"]
+mod.mc_compat = ">=26.1 <=26.1.2"
+mod.mc_releases = ["26.1", "26.1.1", "26.1.2"]
+deps.fabric_api = "0.155.3+26.1.2"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "18.0.2"
+
+["1.21.11"]
+mod.mc_compat = "1.21.11"
+mod.mc_releases = ["1.21.11"]
+deps.fabric_api = "0.141.6+1.21.11"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "17.0.1"
+
+["1.21.10"]
+mod.mc_compat = ">=1.21.9 <=1.21.10"
+mod.mc_releases = ["1.21.9", "1.21.10"]
+deps.fabric_api = "0.138.4+1.21.10"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "16.0.1"
+
+["1.21.8"]
+mod.mc_compat = ">=1.21.6 <=1.21.8"
+mod.mc_releases = ["1.21.6", "1.21.7", "1.21.8"]
+deps.fabric_api = "0.136.1+1.21.8"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "15.0.2"
+
+["1.21.5"]
+mod.mc_compat = "1.21.5"
+mod.mc_releases = ["1.21.5"]
+deps.fabric_api = "0.128.2+1.21.5"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "14.0.2"
+
+["1.21.4"]
+mod.mc_compat = "1.21.4"
+mod.mc_releases = ["1.21.4"]
+deps.fabric_api = "0.119.4+1.21.4"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "13.0.4"
+
+["1.21.3"]
+mod.mc_compat = ">=1.21.2 <=1.21.3"
+mod.mc_releases = ["1.21.2", "1.21.3"]
+deps.fabric_api = "0.114.1+1.21.3"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "12.0.1"
+
+["1.20.6"]
+mod.mc_compat = ">=1.20.5 <=1.21.1"
+mod.mc_releases = ["1.20.5", "1.20.6", "1.21", "1.21.1"]
+deps.fabric_api = "0.100.8+1.20.6"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "10.0.0"
+
+["1.20.4"]
+mod.mc_compat = ">=1.20.3 <=1.20.4"
+mod.mc_releases = ["1.20.3", "1.20.4"]
+deps.fabric_api = "0.97.3+1.20.4"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "9.2.0"
+
+["1.20.2"]
+mod.mc_compat = "1.20.2"
+mod.mc_releases = ["1.20.2"]
+deps.fabric_api = "0.91.6+1.20.2"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "8.0.1"
+
+["1.20.1"]
+mod.mc_compat = ">=1.20 <=1.20.1"
+mod.mc_releases = ["1.20", "1.20.1"]
+deps.fabric_api = "0.92.12+1.20.1"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "7.2.2"
+
+["1.19.4"]
+mod.mc_compat = ">=1.19.3 <=1.19.4"
+mod.mc_releases = ["1.19.3", "1.19.4"]
+deps.fabric_api = "0.87.2+1.19.4"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "6.3.1"
+
+["1.19.2"]
+mod.mc_compat = ">=1.19 <=1.19.2"
+mod.mc_releases = ["1.19", "1.19.1", "1.19.2"]
+deps.fabric_api = "0.77.0+1.19.2"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "4.1.2"
+
+["1.17.1"]
+mod.mc_compat = ">=1.17 <=1.18.2"
+mod.mc_releases = ["1.17", "1.17.1", "1.18", "1.18.1", "1.18.2"]
+deps.fabric_api = "0.46.1+1.17"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "2.0.17"
+
+["1.16.5"]
+mod.mc_compat = ">=1.16.2 <=1.16.5"
+mod.mc_releases = ["1.16.2", "1.16.3", "1.16.4", "1.16.5"]
+deps.fabric_api = "0.42.0+1.16"
+deps.modmenu_group = "com.terraformersmc"
+deps.modmenu = "1.16.23"
+
+["1.16.1"]
+mod.mc_compat = ">=1.16 <=1.16.1"
+mod.mc_releases = ["1.16", "1.16.1"]
+deps.fabric_api = "0.18.0+build.387-1.16.1"
+deps.modmenu_group = "io.github.prospector"
+deps.modmenu = "1.14.5+build.30"
+
+["1.15.2"]
+mod.mc_compat = ">=1.15 <=1.15.2"
+mod.mc_releases = ["1.15", "1.15.1", "1.15.2"]
+deps.fabric_api = "0.28.5+1.15"
+deps.modmenu_group = "io.github.prospector"
+deps.modmenu = "1.10.3+build.36"
+
+["1.14.4"]
+mod.mc_compat = ">=1.14 <=1.14.4"
+mod.mc_releases = ["1.14", "1.14.1", "1.14.2", "1.14.3", "1.14.4"]
+deps.fabric_api = "0.28.5+1.14"
+deps.modmenu_group = "io.github.prospector"
+deps.modmenu = "1.7.17+build.1"

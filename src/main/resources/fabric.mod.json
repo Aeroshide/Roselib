@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "rose_bush",
+  "id": "${id}",
   "version": "${version}",
-  "name": "Rose Bush",
+  "name": "${name}",
   "description": "Aeroshide's custom fabric library for common bindings and backend",
   "authors": [
     "Aeroshide"
@@ -14,18 +14,26 @@
   "icon": "assets/rose_bush/icon.png",
   "environment": "*",
   "entrypoints": {
-    "client": [
-      "com.aeroshide.rose_bush.RoseBushClient"
+    "preLaunch": [
+      "com.aeroshide.rose_bush.fabric.RoseBushPreLaunch"
     ],
     "main": [
-      "com.aeroshide.rose_bush.RoseBush"
+      "com.aeroshide.rose_bush.fabric.RoseBushFabric"
+    ],
+    "client": [
+      "com.aeroshide.rose_bush.fabric.RoseBushFabricClient"
+    ],
+    "modmenu": [
+      "com.aeroshide.rose_bush.fabric.ModMenuCompat"
     ]
   },
   "mixins": [
     "rose_bush.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=${loader_version}",
-    "minecraft": ">=${minecraft_version}"
+    "fabricloader": ">=0.15.0",
+    "${fabricApiDep}": "*",
+    "minecraft": "${minecraft}",
+    "java": ">=${java}"
   }
 }
