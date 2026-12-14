@@ -9,5 +9,6 @@ public final class RoseBushFabric implements ModInitializer {
     public void onInitialize() {
         ModPlatform.bindBridge(new FabricPlatform());
         RoseBushSelfConfig.init();
+        WorldLifecycleHooks.init();
     }
 }

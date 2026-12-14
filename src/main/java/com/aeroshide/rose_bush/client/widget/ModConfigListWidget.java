@@ -186,7 +186,7 @@ public final class ModConfigListWidget extends AbstractSelectionList<ModConfigLi
             this.nameText = GuiCompatAbstraction.literal(modInfo.getName());
             String cleanVer = modInfo.getVersion() != null ? modInfo.getVersion().split("\\+")[0] : "";
             this.versionText = GuiCompatAbstraction.literal(cleanVer);
-            String customUnavailable = "rose_bush.config." + modInfo.getModId() + ".unavailable";
+            String customUnavailable = modInfo.getModId() + ".config.unavailable";
             this.unavailableTooltip = GuiCompatAbstraction.hasTranslation(customUnavailable)
                     ? GuiCompatAbstraction.translatable(customUnavailable)
                     : GuiCompatAbstraction.translatable("rose_bush.gui.config.unavailable");

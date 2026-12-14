@@ -91,7 +91,7 @@ public final class RoseOptionListWidget extends ContainerObjectSelectionList<Ros
             if (!this.config.isCategoryVisible(categoryId)) {
                 continue;
             }
-            String catKey = "rose_bush.config." + this.config.getModId() + ".category." + categoryId;
+            String catKey = this.config.getModId() + ".category." + categoryId;
             Component catTitle = GuiCompatAbstraction.hasTranslation(catKey)
                     ? GuiCompatAbstraction.translatable(catKey)
                     : (GuiCompatAbstraction.hasTranslation(categoryId) ? GuiCompatAbstraction.translatable(categoryId) : GuiCompatAbstraction.literal(categoryId));

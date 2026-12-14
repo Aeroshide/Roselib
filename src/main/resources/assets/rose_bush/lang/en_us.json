@@ -10,10 +10,10 @@
   "rose_bush.gui.toast.error.title": "Rose Bush Error",
   "rose_bush.gui.toast.error.load": "Failed to load %s config (%s). Check the log.",
   "rose_bush.gui.toast.error.save": "Failed to save %s config (%s). Check the log.",
-  "rose_bush.config.rose_bush.option.optionsButton": "Options Screen Button",
-  "rose_bush.config.rose_bush.option.optionsButton.description": "Controls whether the Rose Bush button appears on the Options screen.",
-  "rose_bush.config.rose_bush.option.optionsButton.value.ALWAYS": "Always",
-  "rose_bush.config.rose_bush.option.optionsButton.value.HIDDEN": "Hidden",
-  "rose_bush.config.rose_bush.option.checkForUpdates": "Check for Updates",
-  "rose_bush.config.rose_bush.option.checkForUpdates.description": "Allows mods registered with Rose Bush to check for updates asynchronously in the background."
+  "rose_bush.option.optionsButton": "Options Screen Button",
+  "rose_bush.option.optionsButton.description": "Controls whether the Rose Bush button appears on the Options screen.",
+  "rose_bush.option.optionsButton.value.ALWAYS": "Always",
+  "rose_bush.option.optionsButton.value.HIDDEN": "Hidden",
+  "rose_bush.option.checkForUpdates": "Check for Updates",
+  "rose_bush.option.checkForUpdates.description": "Allows mods registered with Rose Bush to check for updates asynchronously in the background."
 }

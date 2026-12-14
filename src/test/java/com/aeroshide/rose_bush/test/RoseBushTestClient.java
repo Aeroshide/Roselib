@@ -1,9 +1,15 @@
 package com.aeroshide.rose_bush.test;
 
+import com.aeroshide.rose_bush.api.compat.CommandCompat;
+import com.aeroshide.rose_bush.api.compat.TextCompat;
 import com.aeroshide.rose_bush.api.networking.updater.UpdateChecker;
 import com.aeroshide.rose_bush.api.networking.updater.UpdateContext;
 import com.aeroshide.rose_bush.api.networking.updater.UpdateProvider;
 import com.aeroshide.rose_bush.api.networking.updater.UpdateResult;
+import com.aeroshide.rose_bush.api.persistence.world.WorldConfig;
+import com.aeroshide.rose_bush.api.persistence.world.WorldOption;
+import com.aeroshide.rose_bush.api.persistence.world.builders.WorldConfigBuilder;
+import com.aeroshide.rose_bush.core.world.WorldPathResolver;
 import com.aeroshide.rose_bush.client.GuiCompatAbstraction;
 import com.aeroshide.rose_bush.client.screen.ConfigScreen;
 import com.aeroshide.rose_bush.client.screen.ModConfigScreen;
@@ -151,6 +157,31 @@ public final class RoseBushTestClient implements ClientModInitializer {
             RoseBushSelfConfig.CHECK_FOR_UPDATES.reset();
             if (!res.isPresent() || res.get().getStatus() != UpdateResult.Status.UPDATE_AVAILABLE) {
                 throw new AssertionError("Update checker did not cache expected UPDATE_AVAILABLE result");
+            }
+
+            if (!"ok".equals(TextCompat.literal("ok").getString())) {
+                throw new AssertionError("TextCompat.literal failed");
+            }
+            if (TextCompat.translatable("rose_bush.gui.config.title") == null) {
+                throw new AssertionError("TextCompat.translatable returned null");
+            }
+            if (CommandCompat.requirePermission(2) == null || CommandCompat.playerArgument() == null) {
+                throw new AssertionError("CommandCompat helpers returned null");
+            }
+            WorldConfigBuilder worldBuilder = WorldConfig.builder("rose_bush_test_world").file("test_world.json").dataVersion(1);
+            WorldOption<Double> worldMult = worldBuilder.doubleOption("mult", 2.5).bounds(0.0, 100.0).register();
+            WorldConfig worldCfg = worldBuilder.buildAndRegister();
+            if (!"test_world.json".equals(worldCfg.getRelativePath()) || !Double.valueOf(2.5).equals(worldMult.getDefault())) {
+                throw new AssertionError("WorldConfig builder registration failed");
+            }
+            boolean rejectedEscape = false;
+            try {
+                WorldPathResolver.resolveSafePath(cfgPath.getParent(), "../escape.json");
+            } catch (IllegalArgumentException expected) {
+                rejectedEscape = true;
+            }
+            if (!rejectedEscape) {
+                throw new AssertionError("WorldPathResolver failed to reject path traversal");
             }
 
             LogManager.LOGGER.info("ROSEBUSH_TEST_PASSED");

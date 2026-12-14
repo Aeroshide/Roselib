@@ -42,7 +42,7 @@ public abstract class AbstractOptionImpl<T> implements RoseOption<T> {
         this.type = type;
         this.defaultSupplier = defaultSupplier;
         this.hidden = hidden;
-        this.nameKey = nameKey != null ? nameKey : ("rose_bush.config." + modId + ".option." + id);
+        this.nameKey = nameKey != null ? nameKey : (modId + ".option." + id);
         this.descriptionKey = descriptionKey != null ? descriptionKey : (this.nameKey + ".description");
         this.valueTextFormatter = valueTextFormatter;
         this.visibleWhen = visibleWhen;
