@@ -1,0 +1,19 @@
+{
+  "rose_bush.gui.config.button_hover": "Rose Config",
+  "rose_bush.gui.config.title": "Rose Bush Config Menu",
+  "rose_bush.gui.config.no_configs": "No mods to configure here. (HOW?! PLEASE DON'T HAPPEN???)",
+  "rose_bush.gui.config.unavailable": "This config is unavailable right now.",
+  "rose_bush.gui.config.search": "Search...",
+  "rose_bush.gui.config.reset": "Reset to default",
+  "rose_bush.gui.update.available": "Update available: %s (click to open)",
+  "rose_bush.gui.update.alert": "Important update: %s (click to open)",
+  "rose_bush.gui.toast.error.title": "Rose Bush Error",
+  "rose_bush.gui.toast.error.load": "Failed to load %s config (%s). Check the log.",
+  "rose_bush.gui.toast.error.save": "Failed to save %s config (%s). Check the log.",
+  "rose_bush.option.optionsButton": "Options Screen Button",
+  "rose_bush.option.optionsButton.description": "Controls whether the Rose Bush button appears on the Options screen.",
+  "rose_bush.option.optionsButton.value.ALWAYS": "Always",
+  "rose_bush.option.optionsButton.value.HIDDEN": "Hidden",
+  "rose_bush.option.checkForUpdates": "Check for Updates",
+  "rose_bush.option.checkForUpdates.description": "Allows mods registered with Rose Bush to check for updates asynchronously in the background."
+}
