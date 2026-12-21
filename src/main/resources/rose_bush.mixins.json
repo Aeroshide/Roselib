@@ -2,6 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "com.aeroshide.rose_bush.mixin",
+  "plugin": "com.aeroshide.rose_bush.mixin.RoseBushMixinPlugin",
   "compatibilityLevel": "${java}",
   "mixins": [
   ],

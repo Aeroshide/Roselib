@@ -403,7 +403,7 @@ public final class GuiCompatAbstraction {
 
     //? if >=26.1 {
     public static void drawText(GuiGraphicsExtractor graphics, Font font, Component text, int x, int y, int color) {
-        graphics.text(font, text, x, y, color | 0xFF000000, false);
+        graphics.text(font, text, x, y, color | 0xFF000000, true);
     }
 
     public static void drawShadowText(GuiGraphicsExtractor graphics, Font font, Component text, int x, int y, int color) {
@@ -411,7 +411,7 @@ public final class GuiCompatAbstraction {
     }
 
     public static void drawSeqText(GuiGraphicsExtractor graphics, Font font, FormattedCharSequence seq, int x, int y, int color) {
-        graphics.text(font, seq, x, y, color | 0xFF000000, false);
+        graphics.text(font, seq, x, y, color | 0xFF000000, true);
     }
 
     public static void drawCenteredText(GuiGraphicsExtractor graphics, Font font, Component text, int x, int y, int color) {
@@ -458,7 +458,11 @@ public final class GuiCompatAbstraction {
     }
     //?} elif >=1.20 {
     /*public static void drawText(GuiGraphics graphics, Font font, Component text, int x, int y, int color) {
+        //? if >=1.20.5 {
+        graphics.drawString(font, text, x, y, color | 0xFF000000, true);
+        //?} else {
         graphics.drawString(font, text, x, y, color | 0xFF000000, false);
+        //?}
     }
 
     public static void drawShadowText(GuiGraphics graphics, Font font, Component text, int x, int y, int color) {
@@ -466,7 +470,11 @@ public final class GuiCompatAbstraction {
     }
 
     public static void drawSeqText(GuiGraphics graphics, Font font, FormattedCharSequence seq, int x, int y, int color) {
+        //? if >=1.20.5 {
+        graphics.drawString(font, seq, x, y, color | 0xFF000000, true);
+        //?} else {
         graphics.drawString(font, seq, x, y, color | 0xFF000000, false);
+        //?}
     }
 
     public static void drawCenteredText(GuiGraphics graphics, Font font, Component text, int x, int y, int color) {

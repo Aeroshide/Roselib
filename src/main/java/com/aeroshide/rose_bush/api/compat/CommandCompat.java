@@ -29,14 +29,18 @@ import net.minecraft.commands.CommandBuildContext;
 
 //? if >=26.4 {
 import net.minecraft.commands.CommandPermissionLevels;
+import net.minecraft.commands.arguments.BooleanArgument;
 import net.minecraft.commands.arguments.DoubleArgument;
+import net.minecraft.commands.arguments.IntegerArgument;
 import net.minecraft.server.permissions.PermissionCheck;
 //?} elif >=1.21.11 {
 /*import net.minecraft.server.permissions.PermissionCheck;
 *///?}
 
 //? if <26.4 {
-/*import com.mojang.brigadier.arguments.DoubleArgumentType;
+/*import com.mojang.brigadier.arguments.BoolArgumentType;
+import com.mojang.brigadier.arguments.DoubleArgumentType;
+import com.mojang.brigadier.arguments.IntegerArgumentType;
 *///?}
 
 public final class CommandCompat {
@@ -105,6 +109,54 @@ public final class CommandCompat {
         return DoubleArgument.getDouble(ctx, name);
         //?} else {
         /*return DoubleArgumentType.getDouble(ctx, name);
+        *///?}
+    }
+
+    public static ArgumentType<Integer> integerArgument() {
+        //? if >=26.4 {
+        return IntegerArgument.integer();
+        //?} else {
+        /*return IntegerArgumentType.integer();
+        *///?}
+    }
+
+    public static ArgumentType<Integer> integerArgument(int min) {
+        //? if >=26.4 {
+        return IntegerArgument.integer(min);
+        //?} else {
+        /*return IntegerArgumentType.integer(min);
+        *///?}
+    }
+
+    public static ArgumentType<Integer> integerArgument(int min, int max) {
+        //? if >=26.4 {
+        return IntegerArgument.integer(min, max);
+        //?} else {
+        /*return IntegerArgumentType.integer(min, max);
+        *///?}
+    }
+
+    public static int getInteger(CommandContext<CommandSourceStack> ctx, String name) {
+        //? if >=26.4 {
+        return IntegerArgument.getInteger(ctx, name);
+        //?} else {
+        /*return IntegerArgumentType.getInteger(ctx, name);
+        *///?}
+    }
+
+    public static ArgumentType<Boolean> boolArgument() {
+        //? if >=26.4 {
+        return BooleanArgument.bool();
+        //?} else {
+        /*return BoolArgumentType.bool();
+        *///?}
+    }
+
+    public static boolean getBool(CommandContext<CommandSourceStack> ctx, String name) {
+        //? if >=26.4 {
+        return BooleanArgument.getBool(ctx, name);
+        //?} else {
+        /*return BoolArgumentType.getBool(ctx, name);
         *///?}
     }
 
