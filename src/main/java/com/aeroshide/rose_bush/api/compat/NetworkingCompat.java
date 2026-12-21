@@ -60,9 +60,9 @@ public final class NetworkingCompat {
     static Identifier channelId(String namespace, String path) {
         return Identifier.fromNamespaceAndPath(namespace, path);
     }
-    //?} elif >=1.21 {
+    //?} elif >=1.20.5 {
     /*static ResourceLocation channelId(String namespace, String path) {
-        return ResourceLocation.fromNamespaceAndPath(namespace, path);
+        return ResourceLocation.tryParse(namespace + ":" + path);
     }
     *///?} else {
     /*static ResourceLocation channelId(String namespace, String path) {
@@ -71,7 +71,7 @@ public final class NetworkingCompat {
     *///?}
 
     //? if >=1.20.5 {
-    public static final class RawPayload implements CustomPacketPayload {
+    static final class RawPayload implements CustomPacketPayload {
         private final CustomPacketPayload.Type<RawPayload> payloadType;
         private final byte[] data;
 

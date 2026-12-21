@@ -119,16 +119,19 @@ tasks {
         val mixinJava = "JAVA_$javaMajor"
         val fabricApiDep = if (sc.current.parsed >= "1.19") "fabric-api" else "fabric"
 
+        val modFullVersion = project.version.toString()
+
         val props = buildMap {
             register("id", "mod.id")
             register("name", "mod.name")
-            register("version", "mod.version")
+            put("version", modFullVersion)
             register("minecraft", "mod.mc_compat")
             put("java", javaMajor)
             put("mixinJava", mixinJava)
             put("fabricApiDep", fabricApiDep)
         }
 
+        inputs.property("version", modFullVersion)
         inputs.property("java", javaMajor)
         inputs.property("mixinJava", mixinJava)
         inputs.property("fabricApiDep", fabricApiDep)

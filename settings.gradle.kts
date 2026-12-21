@@ -16,7 +16,7 @@ plugins {
 stonecutter {
     create(rootProject) {
         versions(
-            "26.4",
+            "26.4.1",
             "26.3",
             "26.2",
             "26.1.2",
