@@ -132,8 +132,6 @@ public final class ModConfigScreen extends Screen {
         }
         //? if <1.20.2 {
         this.renderBackground(graphics);
-        //?} elif <1.20.5 {
-        this.renderBackground(graphics, mouseX, mouseY, delta);
         //?}
         super.render(graphics, mouseX, mouseY, delta);
         GuiCompatAbstraction.drawCenteredText(graphics, this.font, this.title, this.width / 2, 10, 0xFFFFFF);
@@ -170,6 +168,13 @@ public final class ModConfigScreen extends Screen {
         if (this.list != null && this.list.getPendingTooltip() != null) {
             GuiCompatAbstraction.drawScreenTooltip(this, this.font, this.list.getPendingTooltip(), this.list.getPendingTooltipX(), this.list.getPendingTooltipY());
         }
+    }
+    *///?}
+
+    //? if >=1.20.2 && <1.20.5 {
+    /*@Override
+    public void renderBackground(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
+        this.renderDirtBackground(graphics);
     }
     *///?}
 

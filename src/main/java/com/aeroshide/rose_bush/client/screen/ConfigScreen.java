@@ -61,10 +61,12 @@ public final class ConfigScreen extends Screen {
             /*this.searchField.setFocus(true);
             *///?}
             this.searchField.setCanLoseFocus(true);
-            //? if >=1.20.3 {
-            this.list.setY(50);
+            //? if >=1.20.5 {
+            this.list.updateSizeAndPosition(this.width, this.height - 82, 50);
+            //?} elif >=1.20.3 {
+            /*this.list.setY(50);
             this.list.setHeight(this.height - 82);
-            //?} else {
+            *///?} else {
             /*this.list.updateSize(this.width, this.height, 50, this.height - 32);
             *///?}
         } else {
@@ -74,10 +76,12 @@ public final class ConfigScreen extends Screen {
             //?} else {
             /*this.searchField.setFocus(false);
             *///?}
-            //? if >=1.20.3 {
-            this.list.setY(25);
+            //? if >=1.20.5 {
+            this.list.updateSizeAndPosition(this.width, this.height - 57, 25);
+            //?} elif >=1.20.3 {
+            /*this.list.setY(25);
             this.list.setHeight(this.height - 57);
-            //?} else {
+            *///?} else {
             /*this.list.updateSize(this.width, this.height, 25, this.height - 32);
             *///?}
         }
@@ -169,8 +173,6 @@ public final class ConfigScreen extends Screen {
         }
         //? if <1.20.2 {
         this.renderBackground(graphics);
-        //?} elif <1.20.5 {
-        this.renderBackground(graphics, mouseX, mouseY, delta);
         //?}
         super.render(graphics, mouseX, mouseY, delta);
         GuiCompatAbstraction.drawCenteredText(graphics, this.font, this.title, this.width / 2, 10, 0xFFFFFF);
@@ -209,6 +211,13 @@ public final class ConfigScreen extends Screen {
         if (this.list != null && this.list.getPendingTooltip() != null) {
             GuiCompatAbstraction.drawScreenTooltip(this, this.font, this.list.getPendingTooltip(), this.list.getPendingTooltipX(), this.list.getPendingTooltipY());
         }
+    }
+    *///?}
+
+    //? if >=1.20.2 && <1.20.5 {
+    /*@Override
+    public void renderBackground(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
+        this.renderDirtBackground(graphics);
     }
     *///?}
 

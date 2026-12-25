@@ -2,7 +2,7 @@ mod.id = "rose_bush"
 mod.name = "Rose Bush"
 mod.group = "com.aeroshide"
 mod.archives_name = "rose-bush"
-mod.version = "2.0.0"
+mod.version = "2.0.1"
 
 deps.fabric_loader = "0.20.1"
 loomx.loom_version = "1.19.7"

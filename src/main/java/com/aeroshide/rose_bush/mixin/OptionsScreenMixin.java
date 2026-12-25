@@ -68,7 +68,7 @@ public abstract class OptionsScreenMixin extends Screen {
             }
             return;
         }
-        if (this.roseBushConfigButton == null) {
+        if (this.roseBushConfigButton == null || !this.children().contains(this.roseBushConfigButton)) {
             this.roseBushConfigButton = this.addRenderableWidget(this.createRoseBushButton());
         } else {
             GuiCompatAbstraction.setWidgetPosition(this.roseBushConfigButton, this.width / 2 + 159, this.roseBushButtonY());

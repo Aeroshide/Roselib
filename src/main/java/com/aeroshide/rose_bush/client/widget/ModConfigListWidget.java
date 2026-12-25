@@ -479,34 +479,40 @@ public final class ModConfigListWidget extends AbstractSelectionList<ModConfigLi
         @Override
         public void extractContent(GuiGraphicsExtractor graphics, boolean hovered) {
             GuiCompatAbstraction.drawCenteredText(graphics, ModConfigListWidget.this.minecraft.font, this.text,
-                    this.getContentX() + this.getContentWidth() / 2, this.getContentY() + this.getContentHeight() / 2, 0xAAAAAA);
+                    this.getContentX() + this.getContentWidth() / 2,
+                    this.getContentY() + (this.getContentHeight() - ModConfigListWidget.this.minecraft.font.lineHeight) / 2, 0xAAAAAA);
         }
         //?} elif >=26.1 {
         /*@Override
         public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float delta) {
             GuiCompatAbstraction.drawCenteredText(graphics, ModConfigListWidget.this.minecraft.font, this.text,
-                    this.getContentX() + this.getContentWidth() / 2, this.getContentY() + this.getContentHeight() / 2, 0xAAAAAA);
+                    this.getContentX() + this.getContentWidth() / 2,
+                    this.getContentY() + (this.getContentHeight() - ModConfigListWidget.this.minecraft.font.lineHeight) / 2, 0xAAAAAA);
         }
         *///?} elif >=1.21.9 {
         /*@Override
         public void renderContent(GuiGraphics graphics, int mouseX, int mouseY, boolean hovered, float delta) {
             GuiCompatAbstraction.drawCenteredText(graphics, ModConfigListWidget.this.minecraft.font, this.text,
-                    this.getContentX() + this.getContentWidth() / 2, this.getContentY() + this.getContentHeight() / 2, 0xAAAAAA);
+                    this.getContentX() + this.getContentWidth() / 2,
+                    this.getContentY() + (this.getContentHeight() - ModConfigListWidget.this.minecraft.font.lineHeight) / 2, 0xAAAAAA);
         }
         *///?} elif >=1.20 {
         /*@Override
         public void render(GuiGraphics graphics, int index, int top, int left, int width, int height, int mouseX, int mouseY, boolean hovered, float delta) {
-            GuiCompatAbstraction.drawCenteredText(graphics, ModConfigListWidget.this.minecraft.font, this.text, left + width / 2, top + height / 2, 0xAAAAAA);
+            GuiCompatAbstraction.drawCenteredText(graphics, ModConfigListWidget.this.minecraft.font, this.text,
+                    left + width / 2, top + (height - ModConfigListWidget.this.minecraft.font.lineHeight) / 2, 0xAAAAAA);
         }
         *///?} elif >=1.16 {
         /*@Override
         public void render(PoseStack poseStack, int index, int top, int left, int width, int height, int mouseX, int mouseY, boolean hovered, float delta) {
-            GuiCompatAbstraction.drawCenteredText(poseStack, ModConfigListWidget.this.minecraft.font, this.text, left + width / 2, top + height / 2, 0xAAAAAA);
+            GuiCompatAbstraction.drawCenteredText(poseStack, ModConfigListWidget.this.minecraft.font, this.text,
+                    left + width / 2, top + (height - ModConfigListWidget.this.minecraft.font.lineHeight) / 2, 0xAAAAAA);
         }
         *///?} else {
         /*@Override
         public void render(int index, int top, int left, int width, int height, int mouseX, int mouseY, boolean hovered, float delta) {
-            GuiCompatAbstraction.drawCenteredText(ModConfigListWidget.this.minecraft.font, this.text, left + width / 2, top + height / 2, 0xAAAAAA);
+            GuiCompatAbstraction.drawCenteredText(ModConfigListWidget.this.minecraft.font, this.text,
+                    left + width / 2, top + (height - ModConfigListWidget.this.minecraft.font.lineHeight) / 2, 0xAAAAAA);
         }
         *///?}
     }

@@ -342,34 +342,40 @@ public final class RoseOptionListWidget extends ContainerObjectSelectionList<Ros
         @Override
         public void extractContent(GuiGraphicsExtractor graphics, boolean hovered) {
             GuiCompatAbstraction.drawCenteredText(graphics, RoseOptionListWidget.this.minecraft.font, this.title,
-                    this.getContentX() + this.getContentWidth() / 2, this.getContentY() + this.getContentHeight() / 2, 0xFFFFFF);
+                    this.getContentX() + this.getContentWidth() / 2,
+                    this.getContentY() + (this.getContentHeight() - RoseOptionListWidget.this.minecraft.font.lineHeight) / 2, 0xFFFFFF);
         }
         //?} elif >=26.1 {
         /*@Override
         public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float delta) {
             GuiCompatAbstraction.drawCenteredText(graphics, RoseOptionListWidget.this.minecraft.font, this.title,
-                    this.getContentX() + this.getContentWidth() / 2, this.getContentY() + this.getContentHeight() / 2, 0xFFFFFF);
+                    this.getContentX() + this.getContentWidth() / 2,
+                    this.getContentY() + (this.getContentHeight() - RoseOptionListWidget.this.minecraft.font.lineHeight) / 2, 0xFFFFFF);
         }
         *///?} elif >=1.21.9 {
         /*@Override
         public void renderContent(GuiGraphics graphics, int mouseX, int mouseY, boolean hovered, float delta) {
             GuiCompatAbstraction.drawCenteredText(graphics, RoseOptionListWidget.this.minecraft.font, this.title,
-                    this.getContentX() + this.getContentWidth() / 2, this.getContentY() + this.getContentHeight() / 2, 0xFFFFFF);
+                    this.getContentX() + this.getContentWidth() / 2,
+                    this.getContentY() + (this.getContentHeight() - RoseOptionListWidget.this.minecraft.font.lineHeight) / 2, 0xFFFFFF);
         }
         *///?} elif >=1.20 {
         /*@Override
         public void render(GuiGraphics graphics, int index, int top, int left, int width, int height, int mouseX, int mouseY, boolean hovered, float delta) {
-            GuiCompatAbstraction.drawCenteredText(graphics, RoseOptionListWidget.this.minecraft.font, this.title, left + width / 2, top + height / 2, 0xFFFFFF);
+            GuiCompatAbstraction.drawCenteredText(graphics, RoseOptionListWidget.this.minecraft.font, this.title,
+                    left + width / 2, top + (height - RoseOptionListWidget.this.minecraft.font.lineHeight) / 2, 0xFFFFFF);
         }
         *///?} elif >=1.16 {
         /*@Override
         public void render(PoseStack poseStack, int index, int top, int left, int width, int height, int mouseX, int mouseY, boolean hovered, float delta) {
-            GuiCompatAbstraction.drawCenteredText(poseStack, RoseOptionListWidget.this.minecraft.font, this.title, left + width / 2, top + height / 2, 0xFFFFFF);
+            GuiCompatAbstraction.drawCenteredText(poseStack, RoseOptionListWidget.this.minecraft.font, this.title,
+                    left + width / 2, top + (height - RoseOptionListWidget.this.minecraft.font.lineHeight) / 2, 0xFFFFFF);
         }
         *///?} else {
         /*@Override
         public void render(int index, int top, int left, int width, int height, int mouseX, int mouseY, boolean hovered, float delta) {
-            GuiCompatAbstraction.drawCenteredText(RoseOptionListWidget.this.minecraft.font, this.title, left + width / 2, top + height / 2, 0xFFFFFF);
+            GuiCompatAbstraction.drawCenteredText(RoseOptionListWidget.this.minecraft.font, this.title,
+                    left + width / 2, top + (height - RoseOptionListWidget.this.minecraft.font.lineHeight) / 2, 0xFFFFFF);
         }
         *///?}
 

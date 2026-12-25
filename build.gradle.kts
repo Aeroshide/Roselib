@@ -1,6 +1,7 @@
 plugins {
     id("dev.kikugie.loom-back-compat")
     id("maven-publish")
+    id("com.modrinth.minotaur")
 }
 
 version = "${property("mod.version")}+${sc.current.version}"
@@ -171,4 +172,26 @@ publishing {
             from(components["java"])
         }
     }
+}
+
+modrinth {
+    token.set(providers.environmentVariable("MODRINTH_TOKEN").orElse(""))
+    projectId.set("WpCaRM4Y")
+    versionNumber.set(project.version.toString())
+    versionName.set("${property("mod.name")} ${project.version}")
+    versionType.set(providers.gradleProperty("modrinth.versionType").orElse("release"))
+    file.set(loomx.modJar.flatMap { it.archiveFile })
+    additionalFiles.add(loomx.modSourcesJar)
+    gameVersions.addAll(compatibleVersions)
+    loaders.add("fabric")
+    environment.set("client_or_server_prefers_both")
+    changelog.set(
+        providers.environmentVariable("MODRINTH_CHANGELOG")
+            .orElse(providers.gradleProperty("modrinth.changelog"))
+            .orElse("")
+    )
+    dependencies {
+        required.project("fabric-api")
+    }
+    debugMode.set(providers.gradleProperty("modrinth.debug").map { it.toBoolean() }.orElse(false))
 }
